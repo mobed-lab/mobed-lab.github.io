@@ -1,0 +1,109 @@
+
+.SS { FONT-FAMILY:Arial,helvetica,Vernada; font-size: 12px; text-decoration:none; }
+
+input { FONT-SIZE:9pt; line-height: 19px; FONT-FAMILY:Arial,helvetica,Vernada;  COLOR:#666666; BACKGROUND-COLOR:#FFFFFF;}
+select { FONT-SIZE:7pt; FONT-FAMILY:Arial,helvetica,Vernada;  COLOR:#666666; BACKGROUND-COLOR:#FFFFFF;}
+
+TD  { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada;}
+a:link { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a:visited { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a:active { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a:hover { FONT-SIZE:9pt; COLOR:#669900; FONT-FAMILY:Arial,helvetica,Vernada;TEXT-DECORATION:underline; }
+
+a.active{TEXT-DECORATION:underline;COLOR:#000000}
+a.active:hover{COLOR:#669900}
+div.gnb a{FONT-SIZE:12pt }
+
+.tdfont  { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;}
+.tdfont_02  { FONT-SIZE:10pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 20px;}
+.green_01  { FONT-SIZE:20pt; COLOR:#437243; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;}
+.green_02  { FONT-SIZE:11pt; COLOR:#99CC00; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 20px;}
+.green_03  { FONT-SIZE:9pt; COLOR:#669900; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 20px;TEXT-DECORATION:underline;}
+.green_04  { FONT-SIZE:9pt; COLOR:#669900; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;}
+.green_05  { FONT-SIZE:9pt; COLOR:#508574; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;TEXT-DECORATION:none;}
+
+.blue_01  { FONT-SIZE:10pt; COLOR:#003366; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;}
+.blue_02  { FONT-SIZE:10pt; COLOR:#3366CC; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 18px;}
+.blue_03  { FONT-SIZE:9pt; COLOR:#468ED6; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;}
+.blue_04  { FONT-SIZE:9pt; COLOR:#3366CC; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 18px;}
+.blue_05  { FONT-SIZE:9pt; COLOR:#0066FF; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;}
+
+.gray_01  { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;}
+.gray_02  { FONT-SIZE:10pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;}
+
+.violet  { FONT-SIZE:9pt; COLOR:#7967B9; FONT-FAMILY:Arial,helvetica,Vernada ;line-height: 17px;}
+.violet_01  { FONT-SIZE:9pt; COLOR:#9966CC; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;}
+.violet_02  { FONT-SIZE:9pt; COLOR:#8A75D4; FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;}
+
+.table_white  {	FONT-SIZE:9pt;	COLOR:#FFFFFF;	FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;	BACKGROUND : #3788DA; }
+.table_01  { FONT-SIZE:9pt;	COLOR:#003366;	FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;	BACKGROUND : #C3DDF9; }
+.table_02  { FONT-SIZE:9pt;	COLOR:#003366;	FONT-FAMILY:Arial,helvetica,Vernada; line-height: 17px;	BACKGROUND : #EAF3FD; }
+
+a.green_01:link { FONT-SIZE:9pt; COLOR:#437243; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.green_01:visited { FONT-SIZE:9pt; COLOR:#437243; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.green_01:active { FONT-SIZE:9pt; COLOR:#437243; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.green_01:hover { FONT-SIZE:9pt; COLOR:#33AD33; FONT-FAMILY:Arial,helvetica,Vernada;TEXT-DECORATION:underline; }
+
+a.green_02:link { FONT-SIZE:9pt; COLOR:#003366; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.green_02:visited { FONT-SIZE:9pt; COLOR:#003366; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.green_02:active { FONT-SIZE:9pt; COLOR:#003366; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.green_02:hover { FONT-SIZE:9pt; COLOR:#669900; FONT-FAMILY:Arial,helvetica,Vernada;TEXT-DECORATION:underline; }
+
+a.green_03:link { FONT-SIZE:9pt; COLOR:#99CC00; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.green_03:visited { FONT-SIZE:9pt; COLOR:#99CC00; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.green_03:active { FONT-SIZE:9pt; COLOR:#99CC00; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.green_03:hover { FONT-SIZE:9pt; COLOR:#669900; FONT-FAMILY:Arial,helvetica,Vernada;TEXT-DECORATION:underline; }
+
+a.violet_01:link { FONT-SIZE:9pt; COLOR:#9966CC; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.violet_01:visited { FONT-SIZE:9pt; COLOR:#9966CC; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.violet_01:active { FONT-SIZE:9pt; COLOR:#9966CC; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.violet_01:hover { FONT-SIZE:9pt; COLOR:#663399; FONT-FAMILY:Arial,helvetica,Vernada;TEXT-DECORATION:underline; }
+
+a.gray_01:link { FONT-SIZE:9pt; COLOR:#999999; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.gray_01:visited { FONT-SIZE:9pt; COLOR:#999999; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.gray_01:active { FONT-SIZE:9pt; COLOR:#999999; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.gray_01:hover { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada;TEXT-DECORATION:underline; }
+
+a.gray_02:link { FONT-SIZE:11pt; COLOR:#999999; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.gray_02:visited { FONT-SIZE:11pt; COLOR:#999999; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.gray_02:active { FONT-SIZE:11pt; COLOR:#999999; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.gray_02:hover { FONT-SIZE:11pt; COLOR:#669900; FONT-FAMILY:Arial,helvetica,Vernada;TEXT-DECORATION:underline; }
+
+a.blue_5:link { FONT-SIZE:9pt; COLOR:#0066FF; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.blue_5:visited { FONT-SIZE:9pt; COLOR:#0066FF; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.blue_5:active { FONT-SIZE:9pt; COLOR:#0066FF; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.blue_5:hover { FONT-SIZE:9pt; COLOR:#CCCCCC; FONT-FAMILY:Arial,helvetica,Vernada;TEXT-DECORATION:underline; }
+
+a.alumni:link { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.alumni:visited { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.alumni:active { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada; TEXT-DECORATION:none; }
+a.alumni:hover { FONT-SIZE:9pt; COLOR:#666666; FONT-FAMILY:Arial,helvetica,Vernada;TEXT-DECORATION:none; }
+
+.showon {
+ font-size:8pt;
+ background-color:#FFFFCC;
+ color:#0099FF;
+ border:1px solid #0099FF;
+}
+
+.showoff {
+ font-size:8pt;
+ color: #FF0033;
+ background-color:#FFFFCC;
+ border:1px solid #FF0033;
+}
+
+@keyframes blink-effect { 50% { opacity: 0; } }
+.blink_new {
+   color: #c72100;
+   font-size: 8pt;
+   background-color:#FFFFCC;
+   border:1px solid #c72100;
+   animation: blink-effect 2s step-end infinite; 
+      /* 
+       *         animation-name: blink-effect; 
+       *         animation-duration: 1s; 
+       *         animation-iteration-count:infinite; 
+       *         animation-timing-function:step-end;
+       *        */ 
+}

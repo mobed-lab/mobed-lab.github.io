@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- META -->
+<meta charset="utf-8">
+<meta name="Generator" content="XpressEngine">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<!-- TITLE -->
+<title>Mobile Embedded System Laboratory of Yonsei University</title>
+<!-- CSS -->
+<link rel="stylesheet" href="common/css/xe.min.css" />
+<link rel="stylesheet" href="common/js/plugins/ui/jquery-ui.min.css" />
+<link rel="stylesheet" href="layouts/user_layout/user_layout.css" />
+<link rel="stylesheet" href="modules/editor/styles/ckeditor_recommend/style.css" />
+<link rel="stylesheet" href="files/faceOff/400/008/layout.css" />
+<!-- JS -->
+<!--[if lt IE 9]><script src="common/js/jquery-1.x.min.js"></script>
+<![endif]--><!--[if gte IE 9]><!--><script src="common/js/jquery.min.js"></script>
+<!--<![endif]--><script src="common/js/x.min.js"></script>
+<script src="common/js/xe.min.js"></script>
+<!-- RSS -->
+<!-- ICON -->
+<link rel="shortcut icon" href="files/attach/xeicon/favicon.ico" />
+<LINK REL="Stylesheet" TYPE="text/css" HREF="mobed_pages/style.css">
+<!--script  type="text/javascript">
+function clickHandler() {
+
+  var targetId, srcElement, targetElement;
+
+  srcElement = window.event.srcElement;
+
+  if (srcElement.className == "gray_02") {
+
+     targetId1 = srcElement.id + "details";
+
+	 if(srcElement.id == "")
+
+	  return;
+
+     targetElement1 = document.all(targetId1);
+
+     if (targetElement1.style.display == "none") {
+
+        targetElement1.style.display = "";
+
+     } else {
+
+        targetElement1.style.display = "none";
+
+     }
+
+  }
+
+}
+
+
+
+document.onclick = clickHandler;
+
+
+
+var num=1 
+
+
+
+img1 = new Image ()
+img1.src = "mobed_pages/images/research120914/ppt1.jpg"
+
+img2 = new Image ()
+img2.src = "mobed_pages/images/research120914/ppt2.jpg"
+
+img3 = new Image ()
+img3.src = "mobed_pages/images/research120914/ppt3.jpg"
+
+img4 = new Image ()
+img4.src = "mobed_pages/images/research120914/ppt4.jpg"
+
+img5 = new Image ()
+img5.src = "mobed_pages/images/research120914/ppt5.jpg"
+
+img6 = new Image ()
+img6.src = "mobed_pages/images/research120914/ppt6.jpg"
+
+img7 = new Image ()
+img7.src = "mobed_pages/images/research120914/ppt7.jpg"
+
+img8 = new Image ()
+img8.src = "mobed_pages/images/research120914/ppt8.jpg"
+
+img9 = new Image ()
+img9.src = "mobed_pages/images/research120914/ppt9.jpg"
+
+img10 = new Image ()
+img10.src = "mobed_pages/images/research120914/ppt10.jpg"
+
+img11 = new Image ()
+img11.src = "mobed_pages/images/research120914/ppt11.jpg"
+
+img12 = new Image ()
+img12.src = "mobed_pages/images/research120914/ppt12.jpg"
+
+img13 = new Image ()
+img13.src = "mobed_pages/images/research120914/ppt13.jpg"
+
+img14 = new Image ()
+img14.src = "mobed_pages/images/research120914/ppt14.jpg"
+
+img15 = new Image ()
+img15.src = "mobed_pages/images/research120914/ppt15.jpg"
+
+img16 = new Image ()
+img16.src = "mobed_pages/images/research120914/ppt16.jpg"
+
+img17 = new Image ()
+img17.src = "mobed_pages/images/research120914/ppt17.jpg"
+
+img18 = new Image ()
+img18.src = "mobed_pages/images/research120914/ppt18.jpg"
+
+img19 = new Image ()
+img19.src = "mobed_pages/images/research120914/ppt19.jpg"
+
+img20 = new Image ()
+img20.src = "mobed_pages/images/research120914/ppt20.jpg"
+
+img21 = new Image ()
+img21.src = "mobed_pages/images/research120914/ppt21.jpg"
+
+img22 = new Image ()
+img22.src = "mobed_pages/images/research120914/ppt22.jpg"
+
+img23 = new Image ()
+img23.src = "mobed_pages/images/research120914/ppt23.jpg"
+
+img24 = new Image ()
+img24.src = "mobed_pages/images/research120914/ppt24.jpg"
+
+img25 = new Image ()
+img25.src = "mobed_pages/images/research120914/ppt25.jpg"
+
+img26 = new Image ()
+img26.src = "mobed_pages/images/research120914/ppt26.jpg"
+
+img27 = new Image ()
+img27.src = "mobed_pages/images/research120914/ppt27.jpg"
+
+img28 = new Image ()
+img28.src = "mobed_pages/images/research120914/ppt28.jpg"
+
+img29 = new Image ()
+img29.src = "mobed_pages/images/research120914/ppt29.jpg"
+
+img30 = new Image ()
+img30.src = "mobed_pages/images/research120914/ppt30.jpg"
+
+img31 = new Image ()
+img31.src = "mobed_pages/images/research120914/ppt31.jpg"
+
+img32 = new Image ()
+img32.src = "mobed_pages/images/research120914/ppt32.jpg"
+
+img33 = new Image ()
+img33.src = "mobed_pages/images/research120914/ppt33.jpg"
+
+img34 = new Image ()
+img34.src = "mobed_pages/images/research120914/ppt34.jpg"
+
+img35 = new Image ()
+img35.src = "mobed_pages/images/research120914/ppt35.jpg"
+
+img36 = new Image ()
+img36.src = "mobed_pages/images/research120914/ppt36.jpg"
+
+img37 = new Image ()
+img37.src = "mobed_pages/images/research120914/ppt37.jpg"
+
+img38 = new Image ()
+img38.src = "mobed_pages/images/research120914/ppt38.jpg"
+
+img39 = new Image ()
+img39.src = "mobed_pages/images/research120914/ppt39.jpg"
+
+
+function next() 
+
+{ 
+
+    num=num+1 
+
+    if (num>=40) 
+
+    {
+
+        num=39
+
+    } 
+
+    document.sshow.src=eval("img"+num+".src") 
+
+} 
+
+
+
+function prev() 
+
+{ 
+
+    num=num-1 
+
+    if (num<=0) 
+
+    {
+
+        num=1
+
+    } 
+
+    document.sshow.src=eval("img"+num+".src") 
+
+} 
+</script-->
+<style> .xe_content { font-family:Arial, Helvetica, sans-serif;font-size:12px; }</style>
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Mobile Embedded System Laboratory of Yonsei University" /><script>
+//<![CDATA[
+var current_url = "./";
+var request_uri = "./";
+var current_mid = "Research2012";
+var waiting_message = "서버에 요청 중입니다. 잠시만 기다려주세요.";
+var ssl_actions = new Array();
+var default_url = "./";
+var http_port = 80;var https_port = 443;var enforce_ssl = false;xe.current_lang = "ko";
+xe.cmd_find = "찾기";
+xe.cmd_cancel = "취소";
+xe.cmd_confirm = "확인";
+xe.msg_no_root = "루트는 선택 할 수 없습니다.";
+xe.msg_no_shortcut = "바로가기는 선택 할 수 없습니다.";
+xe.msg_select_menu = "대상 메뉴 선택";
+//]]>
+</script>
+</head>
+<body>
+<div class="user_layout">
+	<div>
+		<TABLE WIDTH="754" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+        <TR> 
+          <TD width="150" height="66"> <A HREF="http://www.yonsei.ac.kr" onfocus=blur()><IMG SRC="mobed_pages/images/logo.gif" WIDTH="150" HEIGHT="66" BORDER="0"></A></TD>
+          <TD width="162"> </TD>
+          <TD width="172" align="right" VALIGN="bottom"><a href="index.html">Home</a></TD>
+          <TD width="11" VALIGN="bottom"><img src="mobed_pages/images/t_bar.gif"></TD>
+          <TD width="65" VALIGN="bottom"><a href="Contact_us.html">Contact us</a></TD>
+          <TD width="11" VALIGN="bottom"><a href="#"><img src="mobed_pages/images/space.gif" width=10></a></TD>
+          <TD width="8" VALIGN="bottom"> </TD>
+          <TD width="15" VALIGN="bottom"> </TD>
+        </TR>
+        <TR height="3"> 
+          <TD BGCOLOR="#003172" ></TD>
+          <TD BGCOLOR="#003172" colspan="9"></TD>
+         
+        </TR>
+      </TABLE>
+	</div>
+	<br />
+		<div class="body">
+			<div class="gnb">
+				<h2><a href="index.html">Home</a></h2><h2><a href="Research.html">Research</a></h2><h2><a href="Publication.html">Publication</a></h2><h2><a href="People.html">People</a></h2><h2><a href="Contact_us.html">Contact us</a><div><br/></div></h2>				
+		</div>
+	
+		<hr />
+		<div class="content">﻿
+<table width="597" cellpadding="0" cellspacing="0">
+              <tr> 
+                <td colspan="4"></td>
+              </tr>
+              <tr> 
+                <td colspan="4">RESEARCH</td>
+              </tr>
+              <tr> 
+                <td colspan="4"><img src="mobed_pages/images/line_560.gif"></td>
+              </tr>
+              <tr> 
+                <td colspan="4"><img src="mobed_pages/images/space.gif" height="5"></td>
+              </tr>
+              <tr> 
+                <td colspan="4"><img src="mobed_pages/images/space.gif" height="1"></td>
+              </tr>
+              <tr> 
+                <td width="18" align="right"><span class="gray_02"></span></td>
+                <td width="567" colspan="3"><table width="75%" border="0"> 
+                	 
+                    <tr> 
+                      <td colspan="2"><img src="mobed_pages/images/research120914/ppt1.jpg" border = "0" name="sshow" width="536" height="402"></td>
+                    </tr>
+                    <tr> 
+                      <td width="50%" align="right"><a href ="JavaScript:prev()"><img src="mobed_pages/images/left_2.png" width="40" height="25" BORDER="0"></a><img src="mobed_pages/images/space.gif" width="11" height="8" BORDER="0"></td>
+                      <td width="50%"><img src="mobed_pages/images/space.gif" width="11" height="8" BORDER="0"><a href ="JavaScript:next()" border=0><img src="mobed_pages/images/right_2.png" width="40" height="25" BORDER="0"></a></td>
+                    </tr>
+<tr>
+<td colspan="3">
+<p style="line-height:1.7">               	 
+<br/><br/>
+The MOBED(mobile embedded system) research group at Yonsei Univesity has actively been participating in the research and development of a wide range of embedded and wireless/mobile system software. We are currently interested in (1) embedded operating systems, (2) mobile sensing systems, and (3) context-aware green computing.
+<br/>
+<br /> 
+<b>1.	Embedded operating system</b>
+<br />
+We aim to develop core techniques for target-specific power/performance-aware embedded operating systems, and their optimization. Our current interests include the development of personalized power management techniques for Linux-based handheld devices such as smartphones. We have developed a suite of software, the AppScope Suite(DevScope AppScope, AppScopeViewer), which provides a fine-grained and runtime energy information of Android application, running on diverse types of smartphone platforms. We are presently expanding the AppScope framework to enable the performance and power modeling of Multi-core CPU, GPU, AMOLED display, LTE, eMMC, and various sensor components. We are also developing a light-weight Linux-kernel module to monitor user’s energy-behavior, and developing relevant techniques for personalized energy management of smartphone user. 
+<br />
+<br />
+<b>2.	Mobile sensing system</b><br />
+Our ultimate goal is to understand the “human behavior” with spatio-temporal information, sensed from his/her own smartphone, as well as data collected from the crowd (CrowdSensing). As a first step toward this goal, we have developed a smartphone-based mobile sensing platform, called LifeMap, which enables the automatic detection of user’s POI (point of interest) and his/her routes in everyday life, even in indoors. The core techniques we have developed include the key iLBS (indoor location based service) components, such as inertial sensor-based PDR(pedestrian dead reckoning), automatic WiFi fingerprinting(Auto-fingerprinting), indoor map generation(SmatSLAM, MRI, FingdingMiMo), energy-aware sensing scheduling(SmartDC, FastTrack), automatic POI categorization (CSP), and many more. We are currently expanding the functionality of LifeMap, hoping to use it as a ground tool for our CrowdSensing research. 
+<br />
+<br />
+<b>3.	Context-aware green computing</b><br />
+As for our research on green computing (i.e., smart grid), we have particular interests in the development of context-aware home-energy management. Based on the user context acquired with mobile sensing tools, we can actively manage home appliances, hence reducing overall energy consumption. Towards this goal, we have developed a prototype hardware and software platform, which includes a SmartBox, gateway server, and smartphone-based application.  The SmartBox is a hardware module that is connected the server via power-line communication(PLC) and provides the capability of monitoring and controlling up to 6 power outlets simultaneously. The power outlet can be controlled (on/off) remotely via smartphone. With this platform, we are currently developing various techniques such as supervised/unsupervised NILM (non-intrusive load monitoring), stand-by power management, intelligent appliance control, and so on.
+<br />
+</tr>
+</td>
+</table>
+                  <B></B></td>
+              </tr>
+              <tr> 
+                <td colspan="4"><img src="mobed_pages/images/space.gif" height="20"></td>
+              </tr>
+<!--           <tr> 
+                <td colspan="4"> <p span class="blue_01"><strong>Embedded System 
+                    Software</strong></p></td>
+              </tr>
+              <tr> 
+                <td colspan="4"><img src="mobed_pages/images/space.gif" height="1"></td>
+              </tr>
+              <tr> 
+                <td align="right"><span class="gray_02"><B><img src="mobed_pages/images/bit.gif" ></B></span></td>
+                <td colspan="3"><B><span id="Embedded1" class="gray_02" style="cursor:hand" >&nbsp;Development 
+                  of Power-conscious Embedded Operating System</span></B></td>
+              </tr>
+              <tr> 
+                <td></td>
+                <td colspan="3"> <div id=Embedded1details style="display:None;"> 
+                    <table border = "0" cellspacing="0">
+                      <tr> 
+                        <td><B><span id="Embedded1" class="gray_02" style="cursor:hand" >&nbsp;</span></B>PM 
+                          (Power Management) implementation on Linux and Windows 
+                          CE/.net platforms for handheld &nbsp;&nbsp;devices (cell 
+                          phone, PDA).</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="Embedded1" class="gray_02" style="cursor:hand" >&nbsp;</span></B>Power-aware 
+                          communication techniques for Wireless (801.11b) and 
+                          ad hoc networks.</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="Embedded1" class="gray_02" style="cursor:hand" >&nbsp;</span></B>Mobile 
+                          and ubiquitous computing</td>
+                      </tr>
+                    </table>
+                  </div></td>
+              </tr>
+              <tr> 
+                <td align="right"><span class="gray_02"><B><img src="mobed_pages/images/bit.gif" ></B></span></td>
+                <td colspan="3"><B><span id="Embedded2" class="gray_02" style="cursor:hand" >&nbsp;System 
+                  Software for Ad hoc and Sensor Networks</span></B></td>
+              </tr>
+              <tr> 
+                <td></td>
+                <td colspan="3"> <div id=Embedded2details style="display:None;"> 
+                    <table width="558" border = "0" cellspacing="0">
+                      <tr> 
+                        <td><B><span id="Embedded2" class="gray_02" style="cursor:hand" >&nbsp;</span></B>OS 
+                          for ad hoc and sensor networks</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="Embedded2" class="gray_02" style="cursor:hand" >&nbsp;&nbsp;&nbsp;</span></B>- 
+                          Efficient Resource Utilization, Highly Modular, Low 
+                          Power, Distributed Processing</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="Embedded2" class="gray_02" style="cursor:hand" >&nbsp;</span></B>Middleware</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="Embedded2" class="gray_02" style="cursor:hand" >&nbsp;&nbsp;&nbsp;</span></B>- 
+                          Providing abstraction and mechanisms for sensor nodes</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="Embedded2" class="gray_02" style="cursor:hand" >&nbsp;&nbsp;&nbsp;- 
+                          </span></B>Supporting Development, maintenance of sensor-based 
+                          application</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="Embedded2" class="gray_02" style="cursor:hand" >&nbsp;</span></B>Ad 
+                          hoc sensor protocols</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="Embedded2" class="gray_02" style="cursor:hand" >&nbsp;&nbsp;&nbsp;- 
+                          </span></B>Scalability, Reliability, Energy Efficiency</td>
+                      </tr>
+                    </table>
+                  </div></td>
+              </tr>
+              <tr> 
+                <td colspan="4"><img src="mobed_pages/images/space.gif" height="20"></td>
+              </tr>
+              <tr> 
+                <td colspan="4"> <p span class="blue_01"><strong>Wireless and 
+                    Mobile Multimedia System</strong></p></td>
+              </tr>
+              <tr> 
+                <td colspan="4"><img src="mobed_pages/images/space.gif" height="1"></td>
+              </tr>
+              <tr> 
+                <td width="18" align="right"><span class="gray_02"><B><img src="mobed_pages/images/bit.gif" ></B></span></td>
+                <td width="567" colspan="3"><B><span id="wire1ess" class="gray_02" style="cursor:hand" >&nbsp;Kernel 
+                  Supports for Wireless and Mobile Communications</span></B></td>
+              </tr>
+              <tr> 
+                <td></td>
+                <td colspan="3"> <div id=wire1essdetails style="display:None;"> 
+                    <table width="362" border = "0" cellspacing="0">
+                      <tr> 
+                        <td width="293"><B><span id="wire1ess" class="gray_02" style="cursor:hand" >&nbsp;</span></B>Context-aware 
+                          communication subsystem</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="wire1ess" class="gray_02" style="cursor:hand" >&nbsp;</span></B>Adaptive 
+                          network resource scheduling</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="wire1ess" class="gray_02" style="cursor:hand" >&nbsp;</span></B>QoS-provisioning 
+                          for wireless multimedia applications</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="wire1ess" class="gray_02" style="cursor:hand" >&nbsp;</span></B>Power-aware 
+                          WNIC control (IEEE 802.11)</td>
+                      </tr>
+                    </table>
+                  </div></td>
+              </tr>
+              <tr> 
+                <td width="18" align="right"><span class="gray_02" ><B><img src="mobed_pages/images/bit.gif" ></B></span></td>
+                <td width="567" colspan="3"> <B><span id="tcp" class="gray_02" style="cursor:hand" >&nbsp;TCP/UDP 
+                  Protocol enhancement for wireless and mobile applications</span></B> 
+                </td>
+              </tr>
+              <tr> 
+                <td></td>
+                <td colspan="3"> <div id=tcpdetails style="display:None;"> 
+                    <table border = "0" cellspacing="0">
+                      <tr> 
+                        <td width="355"><B><span id="tcp" class="gray_02" style="cursor:hand" >&nbsp;</span></B>CDMA 
+                          &amp; WiFi (IEEE 802.11) networks</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="tcp" class="gray_02" style="cursor:hand" >&nbsp;</span></B>Network 
+                          status awareness</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="tcp" class="gray_02" style="cursor:hand" >&nbsp;</span></B>Congestion 
+                          detection and avoidance</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="tcp" class="gray_02" style="cursor:hand" >&nbsp;</span></B>Network 
+                          adaptive congestion control</td>
+                      </tr>
+                      <tr> 
+                        <td><B><span id="tcp" class="gray_02" style="cursor:hand" >&nbsp;</span></B>System 
+                          implementation on Linux</td>
+                      </tr>
+                    </table>
+                  </div></td>
+              </tr>
+              <tr> 
+                <td colspan="4"><img src="mobed_pages/images/space.gif" height="20"></td>
+              </tr>
+              <tr> 
+                <td colspan="4"> <p span class="blue_01"><strong>Multimedia Streaming 
+                    System for Wireless Networks</strong></p></td>
+              </tr>
+              <tr> 
+                <td colspan="4"><img src="mobed_pages/images/space.gif" height="1"></td>
+              </tr>
+              <tr> 
+                <td width="18" align="right"><span class="gray_02"><B><img src="mobed_pages/images/bit.gif" ></B></span></td>
+                <td width="567" colspan="3"><B><span class="gray_02">&nbsp;QoS 
+                  architecture for multimedia delivery</span></B></td>
+              </tr>
+			  <tr> 
+                <td width="18" align="right"><span class="gray_02"><B><img src="mobed_pages/images/bit.gif" ></B></span></td>
+                <td width="567" colspan="3"><B><span class="gray_02">&nbsp;CDN 
+                  for streaming applications</span></B></td>
+              </tr>			  			  
+              <tr> 
+                <td colspan="4"><img src="mobed_pages/images/space.gif" height="20"></td>
+              </tr>
+-->            </table>
+		  </TD>
+        </TR>
+      </TABLE>
+</div>
+	</div>
+	<br />
+	<div class="footer">
+<TABLE WIDTH="754" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+	<TR BGCOLOR="#B2B2B2" height="2px">
+		<TD></TD>
+	</TR>
+	<TR height="5px">
+		<TD></TD>
+	</TR>
+	<TR>
+		  
+    <TD><IMG SRC="mobed_pages/images/copy.gif" WIDTH="349" HEIGHT="23" VSPACE="3" BORDER="0" usemap="#Map"></TD>
+	</TR>
+	</TABLE>
+</div>
+</div><!-- ETC -->
+<div class="wfsr"></div>
+<script src="addons/autolink/autolink.js"></script><script src="common/js/plugins/ui/jquery-ui.min.js"></script><script src="common/js/plugins/ui/jquery.ui.datepicker-ko.js"></script><script src="addons/resize_image/js/resize_image.min.js"></script></body>
+</html>

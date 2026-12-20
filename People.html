@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- META -->
+<meta charset="utf-8">
+<meta name="Generator" content="XpressEngine">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<!-- TITLE -->
+<title>Mobile Embedded System Laboratory, Yonsei University</title>
+<!-- CSS -->
+<link rel="stylesheet" href="common/css/xe.min.css" />
+<link rel="stylesheet" href="common/js/plugins/ui/jquery-ui.min.css" />
+<link rel="stylesheet" href="layouts/user_layout/user_layout.css" />
+<link rel="stylesheet" href="modules/editor/styles/ckeditor_recommend/style.css" />
+<link rel="stylesheet" href="files/faceOff/400/008/layout.css" />
+<!-- JS -->
+<!--[if lt IE 9]><script src="common/js/jquery-1.x.min.js"></script>
+<![endif]--><!--[if gte IE 9]><!--><script src="common/js/jquery.min.js"></script>
+<!--<![endif]--><script src="common/js/x.min.js"></script>
+<script src="common/js/xe.min.js"></script>
+<!-- RSS -->
+<!-- ICON -->
+<link rel="shortcut icon" href="files/attach/xeicon/favicon.ico" />
+<LINK REL="Stylesheet" TYPE="text/css" HREF="mobed_pages/style.css">
+<!--script  type="text/javascript">
+function clickHandler() {
+
+  var targetId, srcElement, targetElement;
+
+  srcElement = window.event.srcElement;
+
+  if (srcElement.className == "gray_02") {
+
+     targetId1 = srcElement.id + "details";
+
+	 if(srcElement.id == "")
+
+	  return;
+
+     targetElement1 = document.all(targetId1);
+
+     if (targetElement1.style.display == "none") {
+
+        targetElement1.style.display = "";
+
+     } else {
+
+        targetElement1.style.display = "none";
+
+     }
+
+  }
+
+}
+
+
+
+document.onclick = clickHandler;
+
+
+
+var num=1 
+
+
+
+img1 = new Image ()
+img1.src = "mobed_pages/images/research120914/ppt1.jpg"
+
+img2 = new Image ()
+img2.src = "mobed_pages/images/research120914/ppt2.jpg"
+
+img3 = new Image ()
+img3.src = "mobed_pages/images/research120914/ppt3.jpg"
+
+img4 = new Image ()
+img4.src = "mobed_pages/images/research120914/ppt4.jpg"
+
+img5 = new Image ()
+img5.src = "mobed_pages/images/research120914/ppt5.jpg"
+
+img6 = new Image ()
+img6.src = "mobed_pages/images/research120914/ppt6.jpg"
+
+img7 = new Image ()
+img7.src = "mobed_pages/images/research120914/ppt7.jpg"
+
+img8 = new Image ()
+img8.src = "mobed_pages/images/research120914/ppt8.jpg"
+
+img9 = new Image ()
+img9.src = "mobed_pages/images/research120914/ppt9.jpg"
+
+img10 = new Image ()
+img10.src = "mobed_pages/images/research120914/ppt10.jpg"
+
+img11 = new Image ()
+img11.src = "mobed_pages/images/research120914/ppt11.jpg"
+
+img12 = new Image ()
+img12.src = "mobed_pages/images/research120914/ppt12.jpg"
+
+img13 = new Image ()
+img13.src = "mobed_pages/images/research120914/ppt13.jpg"
+
+img14 = new Image ()
+img14.src = "mobed_pages/images/research120914/ppt14.jpg"
+
+img15 = new Image ()
+img15.src = "mobed_pages/images/research120914/ppt15.jpg"
+
+img16 = new Image ()
+img16.src = "mobed_pages/images/research120914/ppt16.jpg"
+
+img17 = new Image ()
+img17.src = "mobed_pages/images/research120914/ppt17.jpg"
+
+img18 = new Image ()
+img18.src = "mobed_pages/images/research120914/ppt18.jpg"
+
+img19 = new Image ()
+img19.src = "mobed_pages/images/research120914/ppt19.jpg"
+
+img20 = new Image ()
+img20.src = "mobed_pages/images/research120914/ppt20.jpg"
+
+img21 = new Image ()
+img21.src = "mobed_pages/images/research120914/ppt21.jpg"
+
+img22 = new Image ()
+img22.src = "mobed_pages/images/research120914/ppt22.jpg"
+
+img23 = new Image ()
+img23.src = "mobed_pages/images/research120914/ppt23.jpg"
+
+img24 = new Image ()
+img24.src = "mobed_pages/images/research120914/ppt24.jpg"
+
+img25 = new Image ()
+img25.src = "mobed_pages/images/research120914/ppt25.jpg"
+
+img26 = new Image ()
+img26.src = "mobed_pages/images/research120914/ppt26.jpg"
+
+img27 = new Image ()
+img27.src = "mobed_pages/images/research120914/ppt27.jpg"
+
+img28 = new Image ()
+img28.src = "mobed_pages/images/research120914/ppt28.jpg"
+
+img29 = new Image ()
+img29.src = "mobed_pages/images/research120914/ppt29.jpg"
+
+img30 = new Image ()
+img30.src = "mobed_pages/images/research120914/ppt30.jpg"
+
+img31 = new Image ()
+img31.src = "mobed_pages/images/research120914/ppt31.jpg"
+
+img32 = new Image ()
+img32.src = "mobed_pages/images/research120914/ppt32.jpg"
+
+img33 = new Image ()
+img33.src = "mobed_pages/images/research120914/ppt33.jpg"
+
+img34 = new Image ()
+img34.src = "mobed_pages/images/research120914/ppt34.jpg"
+
+img35 = new Image ()
+img35.src = "mobed_pages/images/research120914/ppt35.jpg"
+
+img36 = new Image ()
+img36.src = "mobed_pages/images/research120914/ppt36.jpg"
+
+img37 = new Image ()
+img37.src = "mobed_pages/images/research120914/ppt37.jpg"
+
+img38 = new Image ()
+img38.src = "mobed_pages/images/research120914/ppt38.jpg"
+
+img39 = new Image ()
+img39.src = "mobed_pages/images/research120914/ppt39.jpg"
+
+
+function next() 
+
+{ 
+
+    num=num+1 
+
+    if (num>=40) 
+
+    {
+
+        num=39
+
+    } 
+
+    document.sshow.src=eval("img"+num+".src") 
+
+} 
+
+
+
+function prev() 
+
+{ 
+
+    num=num-1 
+
+    if (num<=0) 
+
+    {
+
+        num=1
+
+    } 
+
+    document.sshow.src=eval("img"+num+".src") 
+
+} 
+</script-->
+<style> .xe_content { font-family:Arial, Helvetica, sans-serif;font-size:12px; }</style>
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Mobile Embedded System Laboratory, Yonsei University" /><script>
+//<![CDATA[
+var current_url = "./";
+var request_uri = "./";
+var current_mid = "People";
+var waiting_message = "서버에 요청 중입니다. 잠시만 기다려주세요.";
+var ssl_actions = new Array();
+var default_url = "./";
+var http_port = 80;var https_port = 443;var enforce_ssl = false;xe.current_lang = "ko";
+xe.cmd_find = "찾기";
+xe.cmd_cancel = "취소";
+xe.cmd_confirm = "확인";
+xe.msg_no_root = "루트는 선택 할 수 없습니다.";
+xe.msg_no_shortcut = "바로가기는 선택 할 수 없습니다.";
+xe.msg_select_menu = "대상 메뉴 선택";
+//]]>
+</script>
+</head>
+<body>
+<div class="user_layout">
+	<div>
+		<TABLE WIDTH="754" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+        <TR> 
+          <TD width="150" height="66"> <A HREF="http://www.yonsei.ac.kr" onfocus=blur()><IMG SRC="mobed_pages/images/logo.gif" WIDTH="150" HEIGHT="66" BORDER="0"></A></TD>
+          <TD width="162"> </TD>
+          <TD width="172" align="right" VALIGN="bottom"><a href="index.html">Home</a></TD>
+          <TD width="11" VALIGN="bottom"><img src="mobed_pages/images/t_bar.gif"></TD>
+          <TD width="65" VALIGN="bottom"><a href="Contact_us.html">Contact us</a></TD>
+          <TD width="11" VALIGN="bottom"><a href="#"><img src="mobed_pages/images/space.gif" width=10></a></TD>
+          <TD width="8" VALIGN="bottom"> </TD>
+          <TD width="15" VALIGN="bottom"> </TD>
+        </TR>
+        <TR height="3"> 
+          <TD BGCOLOR="#003172" ></TD>
+          <TD BGCOLOR="#003172" colspan="9"></TD>
+         
+        </TR>
+      </TABLE>
+	</div>
+	<br />
+		<div class="body">
+			<div class="gnb">
+				<h2><a href="index.html">Home</a></h2><h2><a href="Research.html">Research</a></h2><h2><a href="Publication.html">Publication</a></h2><h2><a href="People.html">People</a></h2><h2><a href="Contact_us.html">Contact us</a><div><br/></div></h2>				
+		</div>
+	
+		<hr />
+		<div class="content">﻿
+    <tr> 
+        <td width="640"></td>
+    </tr>
+    <tr> 
+        <td>PEOPLE</td>
+    </tr>
+    <tr>
+        <td><img src="mobed_pages/images/line_560.gif" width="640"></td>
+    </tr>
+    <tr> 
+        <td><img src="mobed_pages/images/space.gif" height="5"></td>
+    </tr>
+    <tr> 
+        <td height="16"> <p span class="blue_01"><strong>Professor</strong></p></td>
+    </tr>
+    <tr> 
+        <td><table cellpadding="0" cellspacing="0">
+    <tr> 
+        <td width="115" rowspan="5" valign="top"><img src="mobed_pages/images/People/hjcha.jpg" width="105" height="120"></td>
+        <td width="492"><strong>Hojung Cha</strong></td>
+    </tr>
+    <tr> 
+        <td>E-Mail : hjcha AT yonsei.ac.kr</td>
+    </tr>
+    <tr> 
+        <td height="22" valign="top">Phone : +82-2-2123-5711</td>
+    </tr>
+    <tr> 
+        <td height="71" align="left" valign="top">
+        Engineering Building. Rm. D819
+        <br>Dept. of Computer Science, Yonsei University
+        <br>134 Shinchon-dong, Seodaemoon-gu
+        <br>Seoul, 120-749, Korea</td>
+    </tr>
+    <tr> 
+        <td height="62">
+        <strong>Education</strong>
+        <br>Ph.D. 1987-1991 : Dept. of Compuer Science, University of Manchester
+        <br>M.Sc. 1985-1987 : Dept. of Computer Engineering, Seoul National University
+        <br>B.Sc. 1981-1985 : Dept. of Computer Engineering, Seoul National University
+        </td>
+    </tr>
+</table>
+<!-- Don't touch above -->
+<!-- Don't touch above -->
+<!-- Don't touch above -->
+<table>
+<tr> 
+    <td><img src="mobed_pages/images/space.gif" height="25"></td>
+</tr>
+<tr> 
+    <td height="16"><p span class="blue_01"><strong>Students & Members</strong>
+    <br></p></td>
+</tr>
+<tr>
+    <!-- Students table start -->
+    <!-- <td><table width="640" border="0">
+       <tr>
+            <td><table width="320" border="0">
+                <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/shjeon.jpg" width="80" height="105"></td>
+                    <td colspan="2"><strong>Seunghyeok Jeon</strong></td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><img src="mobed_pages/images/Mail.jpg" height="14"></td>
+                    <td width="200" align="left" valign="middle">sh.jeon AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg" height="14"></td>
+                    <td align="left" valign="top">Tiny ML for IoT<br>Battery management</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2018 Yonsei Univ.</td>
+                </tr>
+            </table></td>
+ 
+           <td><table width="320" border="0">
+                <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/shpark.jpg" width="80" height="105"></td>
+                    <td colspan="2">
+                        <a href="https://seonghoon.page"><strong>Seonghoon Park</strong> <img src="mobed_pages/images/Home.jpg" height="14"></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><img src="mobed_pages/images/Mail.jpg" height="14"></td>
+                    <td width="200" align="left" valign="middle">park.s AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg" height="14"></td>
+                    <td align="left" valign="top">Immersive computing<br>Energy optimization</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2018 Yonsei Univ.</td>
+                </tr>
+            </table></td>
+        </tr> -->
+        <tr>
+           <td><table width="320" border="0">
+                <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/jhlee.jpg" width="80" height="105"></td>
+                    <td colspan="2">
+                        <a href="https://jeho-lee.github.io"><strong>Jeho Lee</strong> <img src="mobed_pages/images/Home.jpg" height="14"></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><img src="mobed_pages/images/Mail.jpg" height="14"></td>
+                    <td width="200" align="left" valign="middle">jeholee AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg" height="14"></td>
+                    <td align="left" valign="top">On-device AI<br>Mobile Systems</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2020 Ajou Univ.</td>
+                </tr>
+            </table></td>
+            <td><table width="320" border="0">
+                 <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/hcjun.jpg" width="80" height="105"></td>
+                    <td colspan="2">
+                        <a href="https://hcjun-dev.github.io"><strong>Hyungchol Jun</strong> <img src="mobed_pages/images/Home.jpg" height="14"></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><img src="mobed_pages/images/Mail.jpg" height="14"></td>
+                    <td width="200" align="left" valign="middle">hyungchol.jun AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg" height="14"></td>
+                    <td align="left" valign="top">Immersive computing</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2017 Minnesota State Univ.</td>
+                </tr>
+            </table></td>
+ 
+        </tr>
+       <tr>
+            <!-- <td><table width="320" border="0">
+                <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/chanyoung.png" width="80" height="105"></td>
+                    <td colspan="2">
+                        <a href="https://lovelyzzkei.github.io/"><strong>Chanyoung Jung</strong> <img src="mobed_pages/images/Home.jpg" height="14"></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><a href="mobed_pages/images/People/cyj.jpg"><img src="mobed_pages/images/Mail.jpg" width="18" height="14"></a></td>
+                    <td width="200" align="left" valign="middle">cy.jung AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg"  height="14"></td>
+                    <td align="left" valign="top">On-device AI</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2024 Yonsei Univ.</td>
+                </tr>
+        </table></td> -->
+            <td><table width="320" border="0">
+                <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/gunjoong.png" width="80" height="105"></td>
+                    <td colspan="2">
+                        <a href="https://gunjoong-kim.github.io/"><strong>Gunjoong Kim</strong> <img src="mobed_pages/images/Home.jpg" height="14"></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><img src="mobed_pages/images/Mail.jpg" height="14"></td>
+                    <td width="200" align="left" valign="middle">gunjoong.kim AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg" height="14"></td>
+                    <td align="left" valign="top">Immersive computing</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2024 Univ. of Seoul</td>
+                </tr>
+        </table></td>
+                
+           <td><table width="320" border="0">
+                <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/jaehee.jpg" width="80" height="105"></td>
+                    <td colspan="2"><strong>Jaehee Kim</strong></td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><img src="mobed_pages/images/Mail.jpg" width="18" height="14"></td>
+                    <td width="200" align="left" valign="middle">jaehee.kim AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg"  height="14"></td>
+                    <td align="left" valign="top">On-device AI</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2024 Yonsei Univ.</td>
+                </tr>
+           </table></td>
+        </tr>
+        <!-- <tr>
+             <td><table width="320" border="0">
+                <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/chanyoung.png" width="80" height="105"></td>
+                    <td colspan="2">
+                        <a href="https://lovelyzzkei.github.io/"><strong>Chanyoung Jung</strong> <img src="mobed_pages/images/Home.jpg" height="14"></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><a href="mobed_pages/images/People/cyj.jpg"><img src="mobed_pages/images/Mail.jpg" width="18" height="14"></a></td>
+                    <td width="200" align="left" valign="middle">cy.jung AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg"  height="14"></td>
+                    <td align="left" valign="top">On-device AI</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2024 Yonsei Univ.</td>
+                </tr>
+        </table></td>
+             <td><table width="320" border="0">
+                <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/hyemin.jpg" width="80" height="105"></td>
+                    <td colspan="2"><strong>Hyemin Jeong</strong></td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><a href="mobed_pages/images/People/hmj.png"><img src="mobed_pages/images/Mail.jpg" width="18" height="14"></a></td>
+                    <td width="200" align="left" valign="middle">hm.jeong AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg"  height="14"></td>
+                    <td align="left" valign="top">On-device AI</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2016 Dongguk Univ.<br>Samsung Electronics</td>
+                </tr>
+        </table></td>
+        </tr> -->
+        <tr>
+             <td><table width="320" border="0">
+                <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/dasol.jpg" width="80" height="105"></td>
+                    <td colspan="2"><strong>Dasol Yoon</strong></td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><img src="mobed_pages/images/Mail.jpg" width="18" height="14"></td>
+                    <td width="200" align="left" valign="middle">dasol.yoon AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg"  height="14"></td>
+                    <td align="left" valign="top">On-device AI</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2024 Yonsei Univ.</td>
+                </tr>
+           </table></td>
+           <td><table width="320" border="0">
+                <tr>
+                    <td rowspan="5" align="left" valign="top"><img src="mobed_pages/images/People/hyejin.jpg" width="80" height="105"></td>
+                    <td colspan="2"><strong>Hyejin Park</strong></td>
+                </tr>
+                <tr>
+                    <td width="18" align="left" valign="middle"><img src="mobed_pages/images/Mail.jpg" width="18" height="14"></td>
+                    <td width="200" align="left" valign="middle">hyejin.park AT yonsei.ac.kr</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Interest.jpg"  height="14"></td>
+                    <td align="left" valign="top">Immersive computing</td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><img src="mobed_pages/images/Education.jpg" height="14"></td>
+                    <td align="left" valign="top">B.Sc. 2025 Hongik Univ.</td>
+                </tr>
+           </table></td>
+       </tr>
+       
+    </table></td>
+</tr> <!-- M.Sc Studuents table end -->
+</table>
+<!-- Don't touch below -->
+<!-- Don't touch below -->
+<!-- Don't touch below -->
+<table>
+<tr> 
+    <td><img src="mobed_pages/images/space.gif" height="25"></td>
+</tr>
+<tr> 
+    <td height="16"><p span class="blue_01"><strong><a href="People_alumni.html">Alumni (Next Page)</a></strong><br></p></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</div>
+	</div>
+	<br />
+	<div class="footer">
+<TABLE WIDTH="754" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+	<TR BGCOLOR="#B2B2B2" height="2px">
+		<TD></TD>
+	</TR>
+	<TR height="5px">
+		<TD></TD>
+	</TR>
+	<TR>
+		  
+    <TD><IMG SRC="mobed_pages/images/copy.gif" WIDTH="349" HEIGHT="23" VSPACE="3" BORDER="0" usemap="#Map"></TD>
+	</TR>
+	</TABLE>
+</div>
+</div><!-- ETC -->
+<div class="wfsr"></div>
+<script src="addons/autolink/autolink.js"></script><script src="common/js/plugins/ui/jquery-ui.min.js"></script><script src="common/js/plugins/ui/jquery.ui.datepicker-ko.js"></script><script src="addons/resize_image/js/resize_image.min.js"></script></body>
+</html>
