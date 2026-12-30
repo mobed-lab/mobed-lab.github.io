@@ -177,7 +177,12 @@ def main():
                 print("SKIP (restricted):", mid)
                 continue
             out = page_file(mid)
-            save(out, rewrite_html(text, url, out).encode(cs))
+            text = rewrite_html(text, url, out)
+            if mid.lower() == "publication_past":   # source file is missing on the live site; use the recovered copy
+                src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "publication_past_content.html")
+                with open(src, encoding="utf-8") as f:
+                    text = text.replace('<div class="content"></div>', '<div class="content">' + f.read().strip() + "</div>")
+            save(out, text.encode(cs))
             print("PAGE", mid, "->", out)
         while asset_queue:
             u = asset_queue.popleft()
